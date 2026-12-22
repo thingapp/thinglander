@@ -20,7 +20,7 @@
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <meta name="apple-mobile-web-app-title" content="thing" />
-        <link rel="icon" href="./assets/images/favicon.ico">
+        <link rel="icon" id="favicon" href="./assets/images/favicon.ico">
         <link rel="apple-touch-icon" href="./icons/icon-512x512.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -363,11 +363,11 @@
   <script>
     (() => {
       const stage = document.getElementById('stage');
-      const logo = document.getElementById('logoTrigger');
-      const bodyPath = document.getElementById('pathBody');
-      const crossPath = document.getElementById('pathCrossbar');
-      const dot = document.getElementById('dotI');
-      const outline = document.getElementById('outline');
+      const logoTrigger = document.getElementById('logoTrigger');
+      const pathBody = document.getElementById('pathBody');
+      const pathCrossbar = document.getElementById('pathCrossbar');
+      const dotI = document.getElementById('dotI');
+      const outlineLayer = document.getElementById('outlineLayer');
       const footer = document.getElementById('footer');
 
       document.getElementById('copyright-year').textContent = new Date().getFullYear();
@@ -382,8 +382,8 @@
         background_color: '#21112f',
         theme_color: '#21112f',
         icons: [
-          { src: iconHref, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
-          { src: iconHref, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+          { src: iconHref, sizes: '192x192', type: 'image/x-icon', purpose: 'any maskable' },
+          { src: iconHref, sizes: '512x512', type: 'image/x-icon', purpose: 'any maskable' }
         ]
       };
 
