@@ -20,8 +20,8 @@
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
         <meta name="apple-mobile-web-app-title" content="thing" />
-        <link rel="favicon" href="assets/images/favicon.ico">
-        <link rel="apple-touch-icon" href="/icons/icon-512x512.png" />
+        <link rel="icon" href="./assets/images/favicon.ico">
+        <link rel="apple-touch-icon" href="./icons/icon-512x512.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
@@ -363,10 +363,10 @@
   <script>
     (() => {
       const stage = document.getElementById('stage');
-      const logo = document.getElementById('logo');
-      const bodyPath = document.getElementById('body');
-      const crossPath = document.getElementById('cross');
-      const dot = document.getElementById('dot');
+      const logo = document.getElementById('logoTrigger');
+      const bodyPath = document.getElementById('pathBody');
+      const crossPath = document.getElementById('pathCrossbar');
+      const dot = document.getElementById('dotI');
       const outline = document.getElementById('outline');
       const footer = document.getElementById('footer');
 
@@ -374,9 +374,9 @@
 
       const iconHref = document.getElementById('favicon').href;
       const manifest = {
-        name: 'thing',
-        short_name: 'thing',
-        description: 'thing by Elemono — coming soon.',
+        name: 'Thing',
+        short_name: 'Thing',
+        description: 'Get ready for a new Thing. Coming soon.',
         start_url: '.',
         display: 'standalone',
         background_color: '#21112f',
